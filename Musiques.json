@@ -14,6 +14,9 @@
       { "name": "Epique [Transformers 5]", "id": "117349730201538" },
       { "name": "Important/Départ [TWO LIVES]", "id": "85904000997373" },
       { "name": "Grande Bataille [Triple Domain Expansion]", "id": "104632957922306" },
+      { "name": "Moment Enorme [Tragedy and Fate [FATE]]", "id": "123649745124391" },
+      { "name": "Epique, Combat a venir [Star and Stripes OST [MHA]]", "id": "139135546862025" },
+      { "name": "Armée [Rains of Castamere [GoT]]", "id": "139135546862025" },
       { "name": "Epique [OPM]", "id": "102408843381923" }
     ]
   },
@@ -42,6 +45,8 @@
       { "name": "Punky [Serlo]", "id": "93425334590661" },
       { "name": "Combat Lourd [Exp 33]", "id": "83231601825816" },
       { "name": "Début de Combat [The Feeling of Not Losing (KUROKO)]", "id": "131108542414291" },
+      { "name": "Combat MOTIVATION [BORN OF A STAR]", "id": "113347108013690" },
+      { "name": "Titans [Bloody Rabbit]", "id": "136200759562429" },
       { "name": "Action/Combat [Martial Artist (HXH)]", "id": "125958475267907" }
     ]
   },
@@ -63,6 +68,10 @@
       { "name": "Amusement [Serlo]", "id": "120624822918077" },
       { "name": "Apaisant [Liberio at Night]", "id": "88751580012680" },
       { "name": "Joie [NEXT TO YOU]", "id": "107185409939782" },
+      { "name": "Tension [KILLCAM]", "id": "131554898716376" },
+      { "name": "Epoustouflant [Yugen]", "id": "75425754583161" },
+      { "name": "Calme [Convergence]", "id": "82438271237943" },
+      { "name": "Vivant [Licht Und Schatten]", "id": "84637164972237" },
       { "name": "Seraine [Relais (BOTW)]", "id": "125912752559648" }
     ]
   },
@@ -73,12 +82,13 @@
       { "name": "Triste [THE WAY]", "id": "86740621266528" },
       { "name": "Révelation [KARA'S THEME]", "id": "100287198970994" },
       { "name": "Emotion [Call of Silence]", "id": "112745629739661" },
-      { "name": "Dramatique/Epique [Call of Silence X Zero Eclipse COPYRIGHT]", "id": "101624398295810" },
+      { "name": "Dramatique/Epique [LALALA]", "id": "117365950156680" },
       { "name": "Emouvant [Glassy Sky (TOKYO GHOUL PIANO)]", "id": "74905620245819" },
       { "name": "Emotion x Action [Headlock]", "id": "107306311290319" },
       { "name": "Triste/Mort [Call of Silence X Call Your Name]", "id": "130839385474620" },
       { "name": "Sacrifice/Emouvance [Fin d'SNK]", "id": "128780654323912" },
       { "name": "Grand Moment [Mugen Train Avant Title]", "id": "78100447954905" },
+      { "name": "Sacrifice [Kimi No Chikara]", "id": "128456585474437" },
       { "name": "Emouvant [On My Own (Tokyo Ghoul)]", "id": "134349731110185" }
     ]
   },
