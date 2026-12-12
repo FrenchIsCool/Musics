@@ -16,7 +16,7 @@
       { "name": "Grande Bataille [Triple Domain Expansion]", "id": "104632957922306" },
       { "name": "Moment Enorme [Tragedy and Fate [FATE]]", "id": "123649745124391" },
       { "name": "Epique, Combat a venir [Star and Stripes OST [MHA]]", "id": "139135546862025" },
-      { "name": "Armée [Rains of Castamere [GoT]]", "id": "139135546862025" },
+      { "name": "Armée [Rains of Castamere [GoT]]", "id": "115343700902544" },
       { "name": "Epique [OPM]", "id": "102408843381923" }
     ]
   },
@@ -33,6 +33,7 @@
     "category": "Combat",
     "tracks": [
       { "name": "DOOM", "id": "90021265981669" },
+      { "name": "Boss", "id": "113698364583881" },
       { "name": "Confrontation [Before Lights Out]", "id": "94515669951432" },
       { "name": "Combat Emouvant [Our Drafts Unite]", "id": "108802432873302" },
       { "name": "Action [Reluctant Heroes]", "id": "90481357442847" },
